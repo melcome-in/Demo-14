@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<!-- ── DOMAIN LOCK (anti-clone) — must stay the first script in <head> ── -->
+<script>
+(function(){
+  var h = location.hostname;
+  var ok = (h === 'digiwed161-sys.github.io') || /\.online$/.test(h) ||
+           h === 'localhost' || h === '127.0.0.1' || location.protocol === 'file:';
+  if(!ok){
+    document.documentElement.innerHTML = '';
+    location.replace('https://digiwed.online');
+  }
+})();
+</script>
+<title>Sahal &amp; Nisila — Nikah Invitation</title>
+<meta name="description" content="In the name of Allah — we, Sahal &amp; Nisila, invite you to our Nikah on 27 December 2026 at HIM Hall, Kalamassery, and our reception at M.D Convention Centre, Konnathkunnu.">
+<meta name="theme-color" content="#0c201d">
+
+<!-- Social share / WhatsApp link preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sahal &amp; Nisila | Reception Invitation">
+<meta property="og:description" content="27 December 2026 · Kalamassery, Kerala — You are lovingly invited.">
+<meta property="og:image" content="https://digiwed161-sys.github.io/SahalwedsNisila/og-thumb.jpg?v=7">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://digiwed161-sys.github.io/SahalwedsNisila/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sahal &amp; Nisila | Reception Invitation">
+<meta name="twitter:image" content="https://digiwed161-sys.github.io/SahalwedsNisila/og-thumb.jpg?v=7">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+<!-- Runtime origins -->
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://digiwed-media-broker.murshid161.workers.dev">
+<link rel="dns-prefetch" href="https://yaseen-jumana-wedding-default-rtdb.firebaseio.com">
+<link rel="dns-prefetch" href="https://www.gstatic.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Tenor+Sans&family=Jost:wght@300;400;500&family=Reem+Kufi:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Firebase Compat SDK — deferred: the landing needs no Firebase (init runs on DOMContentLoaded) -->
+<script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- shared SVG symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+    <symbol id="i-dome" viewBox="0 0 24 24"><path d="M12 3v2M7 12a5 5 0 0 1 10 0M5 12h14v8H5zM10 20v-4a2 2 0 0 1 4 0v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+    <symbol id="sprig" viewBox="0 0 120 24"><path d="M2 12h116" stroke="currentColor" stroke-width=".8"/><path d="M60 4l3 8-3 8-3-8z" fill="currentColor"/><circle cx="44" cy="12" r="1.6" fill="currentColor"/><circle cx="76" cy="12" r="1.6" fill="currentColor"/><path d="M30 12c4-5 8-5 10 0M90 12c-4-5-8-5-10 0" fill="none" stroke="currentColor" stroke-width=".8"/></symbol>
+    <symbol id="arch" viewBox="0 0 200 300"><path d="M4 296V100a96 96 0 0 1 192 0v196" fill="none" stroke="currentColor" stroke-width="1"/><path d="M14 296V102a86 86 0 0 1 172 0v194" fill="none" stroke="currentColor" stroke-width=".6" opacity=".6"/></symbol>
+  </defs>
+</svg>
+
+<!-- ── OPENING SCREEN ── -->
+<div id="opening">
+  <div class="op-bg" aria-hidden="true"></div>
+  <div class="op-glow" aria-hidden="true"></div>
+  <div class="op-motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="op-card">
+    <svg class="op-arch" viewBox="0 0 200 300" aria-hidden="true"><path d="M4 296V100a96 96 0 0 1 192 0v196"/><path d="M14 296V102a86 86 0 0 1 172 0v194"/></svg>
+    <div class="op-inner">
+      <div class="open-line"><div class="open-text t0" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div></div>
+      <div class="open-line"><div class="open-text t1">A Reception Invitation</div></div>
+      <div class="ol-mono" aria-label="Sahal &amp; Nisila">
+        <span class="mono-l">S</span><span class="mono-amp">&amp;</span><span class="mono-r">N</span>
+      </div>
+      <div class="mono-date" lang="ar" dir="rtl">٢٠٢٦ . ١٢ . ٢٧</div>
+      <div class="open-divider"></div>
+      <div class="open-line"><div class="open-text t3">27 · December · 2026</div></div>
+      <div class="open-line"><div class="open-text t4" lang="ar" dir="rtl">الْحَمْدُ لِلَّٰه</div></div>
+    </div>
+  </div>
+  <button class="open-btn" type="button" onclick="enterSite()" aria-label="Open the invitation">
+    <span class="seal" aria-hidden="true">S<em>&amp;</em>N</span>
+    <span class="open-btn-txt">Open Invitation</span>
+  </button>
+  <p class="open-hint">Tap the seal to open</p>
+</div>
+
+<!-- ── NAV ── -->
+<nav id="topNav">
+  <a class="nav-logo" href="#home" aria-label="Home">S<em>&amp;</em>N</a>
+  <div class="nav-links">
+    <a href="#details">Events</a>
+    <a href="#dresscode">Attire</a>
+    <a href="#family">Family</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#wishes">Wishes</a>
+  </div>
+  <a class="nav-cta" href="#rsvp-sec">RSVP</a>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="home">
+  <div class="hero-media">
+    <div class="photo-slide active" data-slot="gallery_1">
+      <img class="photo-main slot-img" crossorigin="anonymous" alt="Wedding couple portrait" src="https://images.unsplash.com/photo-1546032996-6dfacbacbf3f?auto=format&amp;fit=crop&amp;w=1800&amp;q=75"/>
+      <div class="gallery-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>PHOTO 1</span></div>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('gallery_1', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('gallery_1')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+    </div>
+    <div class="photo-slide" data-slot="gallery_2">
+      <img class="photo-main slot-img" loading="lazy" crossorigin="anonymous" alt="Couple on the shore" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&amp;fit=crop&amp;w=1800&amp;q=75"/>
+      <div class="gallery-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>PHOTO 2</span></div>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('gallery_2', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('gallery_2')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+    </div>
+    <div class="photo-slide" data-slot="gallery_3">
+      <img class="photo-main slot-img" loading="lazy" crossorigin="anonymous" alt="Couple with bouquet" src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&amp;fit=crop&amp;w=1800&amp;q=75"/>
+      <div class="gallery-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>PHOTO 3</span></div>
+      <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('gallery_3', this)" title="Remove photo">✕</button>
+      <div class="img-slot-add no-pdf" onclick="pickImage('gallery_3')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+    </div>
+    <div class="photo-overlay"></div>
+  </div>
+
+  <div class="hero-side hero-side-l" aria-hidden="true">Nikah · 27 · 12 · 2026</div>
+  <div class="hero-side hero-side-r" aria-hidden="true">Kalamassery · Kerala</div>
+
+  <div class="hero-content">
+    <p class="hl-eyebrow">The Nikah of</p>
+    <h1 class="hero-names">
+      <span class="hn hn-g">Sahal</span>
+      <span class="hn-ar" lang="ar" dir="rtl">سهل</span>
+      <span class="hl-amp">&amp;</span>
+      <span class="hn hn-b">Nisila</span>
+      <span class="hn-ar" lang="ar" dir="rtl">نسيلة</span>
+    </h1>
+    <div class="hl-bismillah">
+      <span class="hl-ayah" lang="ar" dir="rtl">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</span>
+      <span class="hl-trans">“And He placed between you affection and mercy.” <small>Qur'an 30:21</small></span>
+    </div>
+    <div class="hl-date-strip">
+      <div class="ds-item"><span class="ds-val">27</span><span class="ds-lbl">Day</span></div>
+      <div class="ds-item"><span class="ds-val">Dec</span><span class="ds-lbl">Month</span></div>
+      <div class="ds-item"><span class="ds-val">2026</span><span class="ds-lbl">Year</span></div>
+      <div class="ds-item"><span class="ds-val">11:00</span><span class="ds-lbl">AM · Nikah</span></div>
+    </div>
+  </div>
+
+  <div class="photo-nav no-pdf">
+    <span class="pn-count" id="photoCounter">01 / 03</span>
+    <button class="pn-dot active" data-p="0" aria-label="Photo 1"></button>
+    <button class="pn-dot" data-p="1" aria-label="Photo 2"></button>
+    <button class="pn-dot" data-p="2" aria-label="Photo 3"></button>
+  </div>
+
+  <a class="scroll-ind" href="#details" aria-label="Scroll down">
+    <span>Scroll</span>
+    <i class="scroll-line"></i>
+  </a>
+</section>
+
+<!-- ── EDITORIAL BAND ── -->
+<div class="band-wrap" aria-hidden="true">
+<div class="editorial-band">
+  <div class="marquee-track">
+    <span class="marquee-item">Sahal <b>✧</b></span>
+    <span class="marquee-item mi-out">Nisila <b>✧</b></span>
+    <span class="marquee-item">Nikah · 27 December 2026 · 11:00 AM <b>✧</b></span>
+    <span class="marquee-item mi-out">HIM Hall, Kalamassery <b>✧</b></span>
+    <span class="marquee-item">Reception · 6:00 PM · M.D Convention Centre <b>✧</b></span>
+    <span class="marquee-item marquee-ar" lang="ar" dir="rtl">بارك الله لكما <b>✧</b></span>
+    <span class="marquee-item">Sahal <b>✧</b></span>
+    <span class="marquee-item mi-out">Nisila <b>✧</b></span>
+    <span class="marquee-item">Nikah · 27 December 2026 · 11:00 AM <b>✧</b></span>
+    <span class="marquee-item mi-out">HIM Hall, Kalamassery <b>✧</b></span>
+    <span class="marquee-item">Reception · 6:00 PM · M.D Convention Centre <b>✧</b></span>
+    <span class="marquee-item marquee-ar" lang="ar" dir="rtl">بارك الله لكما <b>✧</b></span>
+  </div>
+</div>
+</div>
+
+<!-- ── COUNTDOWN (hides itself at the wedding moment) ── -->
+<div class="cd-band reveal">
+  <div class="cd-pattern" aria-hidden="true"></div>
+  <div class="ar-kicker" lang="ar" dir="rtl">إِنْ شَاءَ اللَّه</div>
+  <div class="cd-title" id="cdHeading">Counting down to our Nikah</div>
+  <div class="cd-grid">
+    <div class="cd-cell"><svg class="cd-ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="cd-track" cx="60" cy="60" r="54"/><circle class="cd-prog" id="cdRingD" cx="60" cy="60" r="54"/></svg><div class="cd-num" id="cdDays">00</div><span class="cd-lbl">Days</span></div>
+    <div class="cd-cell"><svg class="cd-ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="cd-track" cx="60" cy="60" r="54"/><circle class="cd-prog" id="cdRingH" cx="60" cy="60" r="54"/></svg><div class="cd-num" id="cdHours">00</div><span class="cd-lbl">Hours</span></div>
+    <div class="cd-cell"><svg class="cd-ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="cd-track" cx="60" cy="60" r="54"/><circle class="cd-prog" id="cdRingM" cx="60" cy="60" r="54"/></svg><div class="cd-num" id="cdMins">00</div><span class="cd-lbl">Minutes</span></div>
+    <div class="cd-cell"><svg class="cd-ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="cd-track" cx="60" cy="60" r="54"/><circle class="cd-prog" id="cdRingS" cx="60" cy="60" r="54"/></svg><div class="cd-num" id="cdSecs">00</div><span class="cd-lbl">Seconds</span></div>
+  </div>
+</div>
+
+<!-- ── DETAILS SECTION ── -->
+<section class="details-section" id="details">
+  <div class="details-inner">
+    <header class="sec-head reveal">
+      <p class="ar-kicker" lang="ar" dir="rtl">المناسبات</p>
+      <p class="s-label">The Occasions</p>
+      <h2 class="s-title">One blessed day, <em>one lifetime together</em></h2>
+      <svg class="s-sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </header>
+
+    <div class="ev-list">
+      <!-- 01 — NIKAH -->
+      <article class="ev-card ev-card-hero reveal">
+        <div class="ev-photo">
+          <img loading="lazy" alt="Floral wedding aisle" src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&amp;fit=crop&amp;w=1000&amp;q=72"/>
+          <span class="ev-num">01</span>
+        </div>
+        <div class="ev-body">
+          <p class="ev-kicker">Sunday · 27 December 2026</p>
+          <h3 class="ev-name">Nikah <span class="ev-ar" lang="ar" dir="rtl">عقد النكاح</span></h3>
+          <ul class="ev-rows">
+            <li><svg><use href="#i-dome"/></svg><div><span class="udc-label">Time</span><b>11:00 AM</b><small>Sunday, 27 December 2026</small></div></li>
+            <li><svg><use href="#i-pin"/></svg><div><span class="udc-label">Venue</span><b>HIM Hall</b><small>Kalamassery, Ernakulam</small></div></li>
+          </ul>
+          <div class="udc-actions">
+            <a class="btn btn-solid" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nikah+%E2%80%94+Sahal+%26+Nisila&amp;dates=20261227T053000Z/20261227T073000Z&amp;location=HIM+Hall%2C+Kalamassery%2C+Ernakulam" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg>Add to calendar</a>
+            <a class="btn btn-line" href="https://maps.app.goo.gl/mioszFPBkLUdqmAz7" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Directions</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 — RECEPTION -->
+      <article class="ev-card reveal reveal-d2">
+        <div class="ev-photo">
+          <img loading="lazy" alt="Reception hall lit with chandeliers" src="https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?auto=format&amp;fit=crop&amp;w=1000&amp;q=72"/>
+          <span class="ev-num">02</span>
+        </div>
+        <div class="ev-body">
+          <p class="ev-kicker">Sunday · 27 December 2026</p>
+          <h3 class="ev-name">Wedding Reception <span class="ev-ar" lang="ar" dir="rtl">حفل الزفاف</span></h3>
+          <ul class="ev-rows">
+            <li><svg><use href="#i-moon"/></svg><div><span class="udc-label">Time</span><b>6:00 PM – 9:00 PM</b><small>Sunday, 27 December 2026</small></div></li>
+            <li><svg><use href="#i-pin"/></svg><div><span class="udc-label">Venue</span><b>M.D Convention Centre</b><small>Konnathkunnu</small></div></li>
+          </ul>
+          <div class="udc-actions">
+            <a class="btn btn-solid" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+Reception+%E2%80%94+Sahal+%26+Nisila&amp;dates=20261227T123000Z/20261227T153000Z&amp;location=M.D+Convention+Centre%2C+Konnathkunnu" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg>Add to calendar</a>
+            <a class="btn btn-line" href="https://maps.app.goo.gl/CfVff17aGV2DEtJ87" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Directions</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="ev-contact reveal">
+      For any assistance, kindly reach us on
+      <a href="https://wa.me/918111871678?text=Assalamu%20Alaikum%2C%20regarding%20the%20Nikah%20invitation" target="_blank" rel="noopener">+91 81118 71678</a>
+    </p>
+  </div>
+</section>
+
+<!-- ── DRESS CODE ── -->
+<section class="dresscode-section" id="dresscode">
+  <div class="dresscode-card reveal">
+    <div class="dcc-text">
+      <p class="ar-kicker" lang="ar" dir="rtl">اللِّبَاس</p>
+      <span class="s-label">Dress Code</span>
+      <h3 class="dcc-title">Mocha Brown <em>&amp;</em> Neutral Beige</h3>
+      <p class="dcc-note">Kindly grace us in warm brown and soft beige tones.</p>
+    </div>
+    <div class="dcc-swatches">
+      <div class="dcc-swatch"><span class="sw" style="--c:#3B261B"></span><em>Dark Chocolate</em></div>
+      <div class="dcc-swatch"><span class="sw" style="--c:#795139"></span><em>Mocha Brown</em></div>
+      <div class="dcc-swatch"><span class="sw" style="--c:#A57850"></span><em>Caramel Brown</em></div>
+      <div class="dcc-swatch"><span class="sw" style="--c:#D3C1AD"></span><em>Warm Beige</em></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAMILY SECTION (groom's side first) ── -->
+<section class="family-section" id="family">
+  <div class="family-inner">
+    <header class="sec-head reveal">
+      <p class="ar-kicker" lang="ar" dir="rtl">العائلتان</p>
+      <p class="s-label">Two Families, One Journey</p>
+      <h2 class="s-title">With the blessings <em>of our families</em></h2>
+      <svg class="s-sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </header>
+    <div class="family-grid">
+      <div class="fam-block reveal reveal-d1">
+        <div class="fb-role">The Groom</div>
+        <div class="fb-name">Sahal</div>
+        <div class="fb-details">
+          Son of<br>
+          <strong>Abu &amp; Laila Abu</strong><br>
+          Perumbilayil House<br>
+          Puthenchira, Chilanka
+        </div>
+        <div class="fb-gp">
+          Grandson of Late Veerakunji &amp; Late Kochu Kadeeja<br>
+          Siblings: Shibila &amp; Shahana
+        </div>
+      </div>
+
+      <div class="fam-center reveal" aria-hidden="true">
+        <div class="fc-ring"><span>S</span><i>&amp;</i><span>N</span></div>
+      </div>
+
+      <div class="fam-block reveal reveal-d2">
+        <div class="fb-role">The Bride</div>
+        <div class="fb-name">Nisila</div>
+        <div class="fb-details">
+          Daughter of<br>
+          <strong>Harish &amp; Jameela Harish</strong><br>
+          Thyvalappil House<br>
+          Kombara, Aluva
+        </div>
+        <div class="fb-gp">
+          Sibling: Nahan
+        </div>
+      </div>
+    </div>
+
+    <div class="fam-compliments reveal reveal-d3">
+      <span class="cmp-label">Best Compliments from</span>
+      <p class="cmp-names">Muhammad Affan<span class="cmp-sep">✧</span>Azim Ibrahim<span class="cmp-sep">✧</span>Aala Fathima</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── GALLERY ── -->
+<section class="gallery-section" id="gallery">
+  <div class="gallery-inner">
+    <header class="sec-head reveal">
+      <p class="ar-kicker" lang="ar" dir="rtl">لحظات</p>
+      <p class="s-label">Moments</p>
+      <h2 class="s-title">A glimpse of <em>our story</em></h2>
+      <svg class="s-sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </header>
+    <div class="gal-grid" id="galGrid"></div>
+  </div>
+</section>
+
+<!-- ── FAMILY BLESSING ── -->
+<section class="family-blessing">
+  <div class="fbl-inner">
+    <div class="fbl-photo-col reveal">
+      <div class="fbl-photo-wrap" data-slot="blessing">
+        <img class="slot-img" loading="lazy" crossorigin="anonymous" alt="Couple at sunset" src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&amp;fit=crop&amp;w=1000&amp;q=72"/>
+        <div class="gallery-ph fbl-ph" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>COUPLE PHOTO</span></div>
+        <button class="img-delete-btn no-pdf" onclick="deleteSlotImage('blessing', this)" title="Remove photo">✕</button>
+        <div class="img-slot-add no-pdf" onclick="pickImage('blessing')"><div class="plus">+</div><span>ADD PHOTO</span></div>
+      </div>
+    </div>
+    <div class="fbl-text reveal reveal-d2">
+      <p class="ar-kicker" lang="ar" dir="rtl">دُعَاء</p>
+      <p class="s-label">With Love</p>
+      <h2 class="s-title">Blessings from <em>family and friends</em></h2>
+      <p class="fbl-dua" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+      <p class="fbl-quote">“May Allah bless you both, shower His blessings upon you, <em>and unite you in goodness.</em>”</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── RSVP ── -->
+<section class="rsvp-section" id="rsvp-sec">
+  <div class="rsvp-inner">
+    <header class="sec-head reveal">
+      <p class="ar-kicker" lang="ar" dir="rtl">الحضور</p>
+      <p class="s-label">Kindly Respond</p>
+      <h2 class="s-title">Will you <em>join us?</em></h2>
+      <p class="sec-sub">Please let us know by 20 December 2026</p>
+    </header>
+    <form class="rsvp-card reveal" id="rsvpForm" onsubmit="sendRsvp(event)" novalidate>
+      <div class="rs-grid">
+        <label class="fld"><span>Your name</span><input id="rsName" type="text" maxlength="50" autocomplete="name" required></label>
+        <label class="fld"><span>Phone (optional)</span><input id="rsPhone" type="tel" maxlength="20" autocomplete="tel"></label>
+      </div>
+      <fieldset class="rs-choice">
+        <legend>Attending?</legend>
+        <label><input type="radio" name="rsGo" value="yes" checked><span>Joyfully accept</span></label>
+        <label><input type="radio" name="rsGo" value="no"><span>Regretfully decline</span></label>
+      </fieldset>
+      <div class="rs-grid rs-when">
+        <label class="fld"><span>Which occasion</span>
+          <select id="rsEvent"><option value="both">Nikah &amp; Reception</option><option value="nikah">Nikah only</option><option value="reception">Reception only</option></select>
+        </label>
+        <label class="fld"><span>Guests (incl. you)</span>
+          <div class="stepper"><button type="button" onclick="rsStep(-1)" aria-label="Fewer">−</button><input id="rsCount" type="number" min="1" max="10" value="1" inputmode="numeric"><button type="button" onclick="rsStep(1)" aria-label="More">+</button></div>
+        </label>
+      </div>
+      <label class="fld"><span>A note for the couple (optional)</span><textarea id="rsNote" maxlength="300" rows="2"></textarea></label>
+      <button class="btn btn-solid btn-wide" id="rsBtn" type="submit">Send RSVP <svg><use href="#i-arrow"/></svg></button>
+      <p class="rs-done" id="rsDone" hidden></p>
+    </form>
+  </div>
+</section>
+
+<!-- ── WISHES ── -->
+<section class="wishes-section" id="wishes">
+  <div class="wishes-inner">
+    <header class="sec-head reveal">
+      <p class="ar-kicker" lang="ar" dir="rtl">التهاني</p>
+      <p class="s-label">Your Blessings</p>
+      <h2 class="s-title">Send your <em>heartfelt wishes</em></h2>
+      <svg class="s-sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </header>
+    <div class="wform-luxury reveal">
+      <div class="wfl-field">
+        <input type="text" id="wName" placeholder="Your name" maxlength="40"/>
+      </div>
+      <div class="wfl-field">
+        <textarea id="wMsg" placeholder="Write your wishes for Sahal &amp; Nisila…" maxlength="400"></textarea>
+      </div>
+      <button class="wfl-submit send-btn btn btn-solid btn-wide" onclick="sendWish()">Send Wishes <svg><use href="#i-arrow"/></svg></button>
+    </div>
+    <div class="wwall">
+      <p class="wish-count-wrap" id="wishCountWrap" style="display:none">✧ <b id="wishCount">0</b> blessings received</p>
+      <div class="wgrid-lux" id="wishesGrid">
+        <div class="wish-skel"></div><div class="wish-skel"></div><div class="wish-skel"></div>
+      </div>
+      <div style="text-align:center;margin-top:32px">
+        <button class="btn btn-line" id="loadMoreBtn" onclick="loadMore()" style="display:none;margin:0 auto">Load more wishes</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="ft-arch" aria-hidden="true"></div>
+  <p class="ft-thanks">Jazakumullahu khairan</p>
+  <div class="ft-center">Sahal <em>&amp;</em> Nisila<span class="ft-ar" lang="ar" dir="rtl">سهل &amp; نسيلة</span></div>
+  <div class="ft-cols">
+    <div class="ft-left">With love &amp; prayers<br>27 December 2026<br>Kalamassery · Konnathkunnu</div>
+    <div class="ft-right">Nikah · HIM Hall<br>Reception · M.D Convention Centre</div>
+  </div>
+  <div class="card-dl-row">
+    <a id="cardDownloadBtn" class="no-pdf btn btn-solid" href="wedding-card.jpg?v=4"
+       download="Sahal-and-Nisila-Wedding-Card.jpg" onclick="cardDownloadHint()"
+       target="_blank" rel="noopener">↓ Save the wedding card</a>
+  </div>
+  <div class="footer-credit-row ft-tools">
+    <button id="pdfDownloadBtn" type="button" onclick="downloadInvitePDF()" class="no-pdf" aria-label="Download invitation as PDF" title="Save as PDF">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+    </button>
+    <button class="admin-link no-pdf" onclick="openPin()">Admin</button>
+  </div>
+  <div class="ft-cta">
+    <p>Need an invitation website like this? DM <a href="https://www.instagram.com/melcome.in/" target="_blank" rel="noopener noreferrer">@melcome.in</a></p>
+  </div>
+</footer>
+
+<!-- ── LIGHTBOX (gallery) ── -->
+<div id="lightbox" class="no-pdf" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" onclick="lbClose()" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" onclick="lbStep(-1)" aria-label="Previous">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-btn lb-next" onclick="lbStep(1)" aria-label="Next">›</button>
+</div>
+
+<!-- ADMIN / TOAST / BGM-UPLOAD UI -->
+<div id="adminBar" class="no-pdf">ADMIN MODE — UPLOAD PHOTOS / BGM &amp; REPLY TO WISHES<button onclick="exitAdmin()">EXIT</button></div>
+<div id="pinModal" class="no-pdf">
+  <div class="pin-box">
+    <div class="pin-title">Admin access</div>
+    <input id="pinInput" type="password" placeholder="PIN" autocomplete="off"/>
+    <div>
+      <button class="wish-admin-btn" onclick="checkPin()">ENTER</button>
+      <button class="wish-admin-btn" onclick="closePin()" style="margin-right:0">CANCEL</button>
+    </div>
+  </div>
+</div>
+<div class="toast no-pdf" id="toast"></div>
+
+<button id="bgmUploadBtn" class="no-pdf" onclick="bgmAdminMenu()" title="Background music">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><line x1="19" y1="1" x2="19" y2="7"/><line x1="16" y1="4" x2="22" y2="4"/></svg>
+</button>
+<input type="file" id="bgmFileInput" accept="audio/*" style="display:none" onchange="onBgmFileSelected(this)"/>
+<div id="bgmProgOverlay" class="no-pdf"><div id="bgmProgLabel">UPLOADING BGM…</div><div id="bgmProgBar"><div id="bgmProgFill"></div></div></div>
+
+<!-- Background music: a bundled ambient track plays by default; an admin-chosen track (Firebase) replaces it -->
+<audio id="bgMusic" loop preload="auto" src="assets/audio/ambient-nikah.mp3"></audio>
+
+<button id="musicToggle" class="no-pdf" title="Toggle music" aria-label="Toggle music">
+  <span class="mt-bars" id="musicIconOn" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <svg id="musicIconOff" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M9 18V6l12-3v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.6"/>
+    <circle cx="18" cy="15" r="3" stroke="currentColor" stroke-width="1.6"/>
+    <line x1="3" y1="3" x2="21" y2="21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  </svg>
+</button>
+
+<div id="bgmSheet" class="no-pdf" onclick="if(event.target===this)bgmSheetClose()">
+  <div class="bgm-panel" role="dialog" aria-label="Background music">
+    <div class="bgm-head"><b id="bgmSheetTitle">Background music</b><button class="bgm-close" onclick="bgmSheetClose()" aria-label="Close">×</button></div>
+    <div id="bgmMenu" class="bgm-opts">
+      <button class="bgm-opt" onclick="bgmSheetClose();_bgmPick()">Upload your own song<small>An mp3 / m4a from your phone (we recommend a 1–2 minute cut)</small></button>
+      <button class="bgm-opt" onclick="bgmLibOpen()">Choose from the DigiWed library<small>Ready-made wedding tracks — preview and set in one tap</small></button>
+    </div>
+    <div id="bgmFilters" class="bgm-filters" hidden></div>
+    <div id="bgmList" class="bgm-list" hidden></div>
+  </div>
+</div>
+<audio id="bgmPreview" preload="none"></audio>
+
+<script src="js/app.js"></script>
+<script src="js/music.js"></script>
+<script src="js/autoscroll.js"></script>
+</body>
+</html>
